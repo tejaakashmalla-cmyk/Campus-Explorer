@@ -1,0 +1,54 @@
+{
+ "id": "sample",
+ "title": "Sample tour (test imagery)",
+ "startSceneId": "a",
+ "scenes": [
+  {
+   "id": "a",
+   "title": "Test point A",
+   "locationLabel": "Sample data, not a real location",
+   "imageUrl": "/tours/sample/a.jpg",
+   "initialYaw": 0,
+   "hotspots": [
+    {
+     "targetId": "b",
+     "yaw": 0,
+     "pitch": -10
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Test point B",
+   "locationLabel": "Sample data, not a real location",
+   "imageUrl": "/tours/sample/b.jpg",
+   "initialYaw": 0,
+   "hotspots": [
+    {
+     "targetId": "c",
+     "yaw": 0,
+     "pitch": -10
+    },
+    {
+     "targetId": "a",
+     "yaw": 180,
+     "pitch": -10
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Test point C",
+   "locationLabel": "Sample data, not a real location",
+   "imageUrl": "/tours/sample/c.jpg",
+   "initialYaw": 0,
+   "hotspots": [
+    {
+     "targetId": "b",
+     "yaw": 180,
+     "pitch": -10
+    }
+   ]
+  }
+ ]
+}

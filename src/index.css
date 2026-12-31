@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --color-ink:#13251f; --color-paper:#eef2ef; --color-leaf:#1f6f54;
+  --color-laterite:#a93d27; --color-marigold:#f2b233;
+  --font-display:"Bricolage Grotesque",sans-serif; --font-sans:"Figtree",system-ui,sans-serif;
+}
+body{@apply bg-paper text-ink font-sans;}
+h1,h2,h3{@apply font-display;}
+:focus-visible{outline:3px solid var(--color-marigold);outline-offset:2px;}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
